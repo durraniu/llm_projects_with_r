@@ -1,0 +1,29 @@
+project:
+  type: book
+
+book:
+  title: "llm_projects_with_r"
+  author: "Norah Jones"
+  date: "10/31/2025"
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - nimby.qmd
+    - story.qmd
+    - branding.qmd
+    - tourism.qmd
+    - art.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
+
+
+
